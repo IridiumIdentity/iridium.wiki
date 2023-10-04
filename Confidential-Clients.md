@@ -36,3 +36,12 @@ func (c *IridiumClient) exchange() error {
 	return nil
 }
 ```
+
+The Bearer token response should be formatted like the following.
+
+```go 
+  access_token string;
+  refresh_token string;
+  token_type string;
+  expires_in uint64
+```
