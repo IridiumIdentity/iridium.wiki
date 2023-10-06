@@ -40,8 +40,10 @@ func (c *IridiumClient) exchange() error {
 The Bearer token response should be formatted like the following.
 
 ```go 
+type AccessTokenResponse struct {
   access_token string
   refresh_token string
   token_type string
   expires_in uint64
+}
 ```
